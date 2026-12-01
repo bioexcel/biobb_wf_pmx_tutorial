@@ -4,9 +4,10 @@ channels:
   - bioconda
   - nodefaults
 dependencies:
-  - biobb_pmx==5.3.0
-  - biobb_gromacs==5.3.2
-  - biobb_analysis==5.3.0
-  - scipy==1.13
+  - biobb_pmx==5.4.0
+  - biobb_gromacs==5.4.0
+  - biobb_analysis==5.4.0
+  # pmx (gentop) failed on Python 3.14 with KeyError 'N3'; 3.13 works. Lift once pmx runs on 3.14.
+  - python<3.14
   - jupyter
   - plotly
