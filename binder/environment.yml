@@ -7,6 +7,7 @@ dependencies:
   - biobb_pmx==5.4.0
   - biobb_gromacs==5.4.0
   - biobb_analysis==5.4.0
-  # pmx (gentop) failed on Python 3.14 with KeyError 'N3'; 3.13 works. Lift once pmx runs on 3.14.
+  # bioconda builds pmx_biobb (with cpp, needed by pmx) only up to Python 3.13; its py314
+  # package lacks cpp (pmx gentop: KeyError 'N3'). Lift when a py314 build with cpp exists.
   - python<3.14
   - plotly
